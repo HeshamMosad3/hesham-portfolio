@@ -258,8 +258,8 @@ export const projects: Project[] = [
       en: "A platform that builds your profile, analyses your skills and matches you with the right jobs using AI.",
     },
     summary: {
-      ar: "مشروع تخرجي الحاصل على تقدير A+. قدت فريقاً موزعاً على ثلاثة مسارات (الخلفية، والواجهة، والذكاء الاصطناعي)، وبنيت الخلفية بـ ASP.NET Core وفق المعمارية النظيفة. تقدم المنصة تصفح الوظائف، ومتابعة الطلبات، وخرائط تعلّم ذكية، وتحليلاً بالذكاء الاصطناعي، ومجتمعاً للمنشورات.",
-      en: "My A+ graduation project. I led a team split across three tracks (backend, frontend and AI) and built the backend with ASP.NET Core using Clean Architecture. The platform offers job browsing, application tracking, AI roadmaps, AI analysis and a community feed.",
+      ar: "مشروع تخرجي الحاصل على تقدير A+. قدت فريقاً من 8 أعضاء موزعين على ثلاثة مسارات (الخلفية، والواجهة، والذكاء الاصطناعي)، وبنيت الخلفية بـ ASP.NET Core وفق المعمارية النظيفة. تقدم المنصة تصفح الوظائف، ومتابعة الطلبات، وخرائط تعلّم ذكية، وتحليلاً بالذكاء الاصطناعي، ومجتمعاً للمنشورات.",
+      en: "My A+ graduation project. I led a team of 8 split across three tracks (backend, frontend and AI) and built the backend with ASP.NET Core using Clean Architecture. The platform offers job browsing, application tracking, AI roadmaps, AI analysis and a community feed.",
     },
     problem: {
       ar: "الباحث عن عمل يتنقل بين مواقع وملفات متفرقة، ولا يعرف ما المهارات التي تنقصه للوظيفة التي يريدها.",

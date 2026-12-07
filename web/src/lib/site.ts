@@ -7,7 +7,7 @@ export const SITE = {
   phone: "+201010235681",
   whatsapp: "201010235681",
   github: "https://github.com/HeshamMosad3",
-  linkedin: "https://linkedin.com/in/hesham-mosad",
+  linkedin: "https://linkedin.com/in/hesham-mosad-788b85373",
   resume: "/Hesham_Mosad_Resume.pdf",
   photo: "/hesham.jpeg",
 } as const;

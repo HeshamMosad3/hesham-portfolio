@@ -64,7 +64,7 @@ const ar = {
     lead: "أنا هشام، مطوّر ويب من أسيوط. أحب بناء الأنظمة التي تحل مشكلة فعلية، وأحب أن يعرف العميل ما أفعله في كل مرحلة.",
     body: [
       "تخرجت عام 2026 من الجامعة المصرية للتعلم الإلكتروني، تخصص علوم الحاسب وتكنولوجيا المعلومات.",
-      "عملت مع عملاء في السعودية. بنيت الموقع الجديد لدار الرؤى للتدريب بـ Laravel بدءاً من تصميم Figma، وطوّرت تطبيق جوال لشركة ناشئة تبيع قطع غيار السيارات. وكنت قائد الفريق ومطوّر الخلفية في مشروع تخرجنا، وهو منصة توظيف بالذكاء الاصطناعي، قدنا فيه ثلاثة مسارات (الخلفية والواجهة والذكاء الاصطناعي) على مدى 9 أشهر، وحصل على تقدير A+.",
+      "عملت مع عملاء في السعودية. بنيت الموقع الجديد لدار الرؤى للتدريب بـ Laravel بدءاً من تصميم Figma، وطوّرت تطبيق جوال لشركة ناشئة تبيع قطع غيار السيارات. وكنت قائد الفريق ومطوّر الخلفية في مشروع تخرجنا، وهو منصة توظيف بالذكاء الاصطناعي، وقدت فيه فريقاً من 8 أعضاء في ثلاثة مسارات (الخلفية والواجهة والذكاء الاصطناعي) على مدى 9 أشهر، وحصل على تقدير A+.",
       "أركّز على الخلفية: C# وASP.NET Core وSQL Server. وأعمل على الواجهات أيضاً، فأستطيع تسليم المشروع من أوله إلى آخره.",
     ],
     valuesTitle: "كيف أعمل",
@@ -76,12 +76,12 @@ const ar = {
     educationTitle: "التعليم والشهادات",
     education: [
       { t: "بكالوريوس علوم الحاسب وتكنولوجيا المعلومات", d: "الجامعة المصرية للتعلم الإلكتروني · أسيوط", y: "2026" },
-      { t: "متدرب Full Stack .NET", d: "مبادرة مصر الرقمية (DEPI)", y: "" },
+      { t: "متدرب Full Stack .NET", d: "مبادرة مصر الرقمية (DEPI)", y: "2025–2026" },
       { t: "مقدمة في البرمجة بلغة C#", d: "دورة من 42 ساعة", y: "" },
       { t: "ICPC · فرع أسيوط", d: "البرمجة التنافسية", y: "" },
     ],
     languagesTitle: "اللغات",
-    languages: [{ t: "العربية", l: "اللغة الأم", v: 5 }, { t: "الإنجليزية", l: "مستوى أساسي", v: 2 }],
+    languages: [{ t: "العربية", l: "اللغة الأم", v: 5 }, { t: "الإنجليزية", l: "مستوى متوسط", v: 3 }],
   },
   skills: {
     eyebrow: "المهارات",
@@ -89,7 +89,7 @@ const ar = {
     lead: "تحت كل مجموعة شرح بسيط لما تفيدك به.",
     groups: [
       { t: "الخلفية", e: "الجزء الذي يعمل خلف الموقع: الحسابات والصلاحيات ومنطق العمل.", items: ["C#", "ASP.NET Core", "PHP", "Laravel", "REST APIs", "EF Core", "SignalR", "Clean Architecture", "SOLID", "RBAC"] },
-      { t: "قواعد البيانات", e: "مكان حفظ بياناتك، وطريقة الوصول إليها بسرعة.", items: ["SQL Server", "تصميم الجداول", "تحسين الاستعلامات"] },
+      { t: "قواعد البيانات", e: "مكان حفظ بياناتك، وطريقة الوصول إليها بسرعة.", items: ["SQL Server", "MySQL", "تصميم الجداول", "تحسين الاستعلامات"] },
       { t: "الواجهات والجوال", e: "كل ما يراه عميلك ويستخدمه، في المتصفح وفي تطبيقات الجوال.", items: ["JavaScript", "jQuery", "Tailwind CSS", "Bootstrap", "HTML5", "CSS3", "Flutter", "Dart", "Provider", "Hive", "PWA", "Figma إلى كود"] },
       { t: "أسلوب العمل", e: "ما يساعدني على التسليم في الموعد وبشكل منظم.", items: ["Git", "GitHub", "Figma", "العمل الجماعي", "القيادة", "التواصل", "حل المشكلات"] },
       { t: "لغات برمجة أخرى", e: "أساس يسهّل عليّ تعلم أي تقنية جديدة.", items: ["C++", "C", "Java", "PHP"] },
@@ -226,7 +226,7 @@ const en: Dict = {
     lead: "I'm Hesham, a web developer from Assiut, Egypt. I like building systems that solve an actual problem, and I like my clients to know what I'm doing at each stage.",
     body: [
       "I graduated in 2026 from the Egyptian E-Learning University, with a degree in Computer Science and Information Technology.",
-      "I've worked with clients in Saudi Arabia. I built Dar Al-Ruya Training's new website in Laravel, starting from the Figma design, and a mobile app for a startup that sells car parts. I also led the team and built the backend on our graduation project, an AI-based hiring platform: three tracks (backend, frontend and AI) over 9 months, graded A+.",
+      "I've worked with clients in Saudi Arabia. I built Dar Al-Ruya Training's new website in Laravel, starting from the Figma design, and a mobile app for a startup that sells car parts. I also led the team and built the backend on our graduation project, an AI-based hiring platform: a team of 8 across three tracks (backend, frontend and AI) over 9 months, graded A+.",
       "I focus on the backend: C#, ASP.NET Core and SQL Server. I also work on interfaces, so I can deliver a project from start to finish.",
     ],
     valuesTitle: "How I work",
@@ -238,12 +238,12 @@ const en: Dict = {
     educationTitle: "Education and certificates",
     education: [
       { t: "B.Sc. Computer Science and Information Technology", d: "Egyptian E-Learning University · Assiut", y: "2026" },
-      { t: "Full Stack .NET Trainee", d: "Digital Egypt Pioneers Initiative (DEPI)", y: "" },
+      { t: "Full Stack .NET Trainee", d: "Digital Egypt Pioneers Initiative (DEPI)", y: "2025–2026" },
       { t: "Introduction to Programming with C#", d: "42-hour course", y: "" },
       { t: "ICPC · Assiut", d: "Competitive programming", y: "" },
     ],
     languagesTitle: "Languages",
-    languages: [{ t: "Arabic", l: "Native", v: 5 }, { t: "English", l: "Basic", v: 2 }],
+    languages: [{ t: "Arabic", l: "Native", v: 5 }, { t: "English", l: "Intermediate", v: 3 }],
   },
   skills: {
     eyebrow: "Skills",
@@ -251,7 +251,7 @@ const en: Dict = {
     lead: "Under each group is a short note on what it does for your project.",
     groups: [
       { t: "Backend", e: "The part that runs behind the site: accounts, permissions and business logic.", items: ["C#", "ASP.NET Core", "PHP", "Laravel", "REST APIs", "EF Core", "SignalR", "Clean Architecture", "SOLID", "RBAC"] },
-      { t: "Databases", e: "Where your data is stored, and how it's found quickly.", items: ["SQL Server", "Schema design", "Query tuning"] },
+      { t: "Databases", e: "Where your data is stored, and how it's found quickly.", items: ["SQL Server", "MySQL", "Schema design", "Query tuning"] },
       { t: "Interfaces & mobile", e: "Everything your customer sees and uses, in the browser and in mobile apps.", items: ["JavaScript", "jQuery", "Tailwind CSS", "Bootstrap", "HTML5", "CSS3", "Flutter", "Dart", "Provider", "Hive", "PWA", "Figma to code"] },
       { t: "Ways of working", e: "What helps me deliver on time and in an organised way.", items: ["Git", "GitHub", "Figma", "Teamwork", "Leadership", "Communication", "Problem solving"] },
       { t: "Other languages", e: "A base that makes it easier to pick up any new tool.", items: ["C++", "C", "Java", "PHP"] },
